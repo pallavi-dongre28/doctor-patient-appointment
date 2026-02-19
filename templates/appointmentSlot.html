@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" 
+    crossorigin="anonymous">
+</head>
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+  <!-- Navbar -->
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">MediCare</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav mx-auto gap-3">
+        <li class="nav-item"><a class="nav-link " href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link " href="#">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Doctor Appointment</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="/doctorRegister">Enroll as Doctor</a></li>
+      </ul>
+
+      <a href="/logout" class="btn btn-light btn-sm fw-semibold">Logout</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Creating slot for doctor  -->
+
+<div class="container mt-5">
+    <h3 class="heading text-center bg-dark text-white pt-2">Doctor Enrollment Form</h3>
+    <form action="./saveSlot" method="post">
+      <div class="mb-3">
+        <label class="form-label">Doctor Name</label>
+        <input type="text" class="form-control" placeholder="Enter Doctor Name"  aria-describedby="emailHelp" name="doctName">
+      </div>
+       <div class="mb-3">
+        <label class="form-label">Doctor Specialization</label>
+        <input type="text" class="form-control" placeholder="Enter Doctor Name"  aria-describedby="emailHelp" name="doctSpec">
+      </div>
+       <div class="mb-3">
+        <label  class="form-label">Start Time</label>
+        <input type="time" class="form-control" placeholder="Enter Start Time"name="startTime">
+      </div>
+       <div class="mb-3">
+        <label  class="form-label">End Time</label>
+        <input type="time" class="form-control" placeholder="Enter Start Time"name="endTime">
+      </div>
+       <div class="mb-3">
+        <label  class="form-label">Max Patient</label>
+        <input type="text" class="form-control" placeholder="Enter Specialization"name="maxPatient">
+      </div>
+       <div class="mb-3">
+        <label  class="form-label">Status</label>
+        <select name="status" id="">
+          <option value="Available">Available</option>
+          <option value="Cancelled">Cancelled</option>
+        </select>
+      </div>
+
+      <button type="submit" name="register", value="Register"class="btn btn-primary">Submit</button>
+    </form>
+</div>
+</body>
+</html>

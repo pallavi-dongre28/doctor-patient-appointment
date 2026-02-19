@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" 
+    crossorigin="anonymous">
+</head>
+<body>
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+  <!-- Navbar -->
+     <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">MediCare</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav mx-auto gap-3">
+        <li class="nav-item"><a class="nav-link " href="/Appointment/templates/home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link " href="#">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="">Doctor Appointment</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="/doctorPortal">For Doctor</a></li>
+      </ul>
+
+      <a href="/logout" class="btn btn-light btn-sm fw-semibold">Logout</a>
+    </div>
+  </div>
+</nav> 
+
+<!-- Schedule  -->
+
+<div class="container-fluid mt-4">
+  <div class="card shadow-sm">
+    <div class="card-header bg-secondary text-white fw-semibold text-center">
+      Doctor Slots
+    </div>
+
+    <div class="table-responsive">
+      <table class="table table-striped table-hover table-bordered align-middle mb-0">
+        <thead class="table-dark text-center">
+          <tr>
+            <th>Doctor Name</th>
+            <th>Doctor Specialization</th>
+            <th>Start Time</th>
+            <th>End Time</th>
+            <th>Max Patient</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          {% for d in doctor %}
+          <tr>
+            <td class="text-center fw-semibold">{{ d[0] }}</td>
+            <td>{{ d[1] }}</td>
+            <td>{{ d[2] }}</td>
+            <td>{{ d[3] }}</td>
+            <td>{{ d[4] }}</td>
+            <td>{{ d[5] }}</td>
+          </tr>
+        </tbody>
+        {% endfor %}
+
+      </table>
+    </div>
+  </div>
+</div>
+</body>
+</html>

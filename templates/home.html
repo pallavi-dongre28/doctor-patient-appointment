@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" 
+    crossorigin="anonymous">
+</head>
+<body>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+  <!-- Navbar -->
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">MediCare</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav mx-auto gap-3">
+        <li class="nav-item"><a class="nav-link " href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link " href="#">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Doctor Appointment</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="/doctorPortal">For Doctor</a></li>
+      </ul>
+
+      <a href="/logout" class="btn btn-light btn-sm fw-semibold">Logout</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Doctor Image -->
+
+<div class="container-fluid p-0">
+    <img src="{{ url_for('static', filename='doctor.jpg') }}" 
+         class="img-fluid w-100"
+         alt="Doctor Image"
+         style="height: 600px; object-fit: cover;">
+</div>
+
+<!-- About  -->
+
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="row justify-content-center text-center">
+      <div class="col-lg-8">
+
+        <h2 class="fw-bold mb-3">About Us</h2>
+
+        <p class="text-muted">
+          Welcome to <strong>HealthCare Connect</strong>, your trusted doctor appointment
+          platform designed to make healthcare accessible, fast, and reliable.
+        </p>
+
+        <p class="text-muted">
+          Our system helps patients book appointments with experienced doctors
+          across multiple specialties while reducing waiting time.
+        </p>
+
+        <ul class="list-unstyled my-4">
+          <li>✔ Easy online appointment booking</li>
+          <li>✔ Qualified and experienced doctors</li>
+          <li>✔ Secure patient data & privacy</li>
+          <li>✔ 24/7 accessibility</li>
+        </ul>
+
+        <div class="d-flex justify-content-center gap-3">
+          <a href="/bookSlot" class="btn btn-outline-primary">Book Now</a>
+          <a href="./checkSch" class="btn btn-outline-primary">Check Schedule</a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+ <!-- Footer  -->
+
+ <footer class="bg-dark text-light mt-5">
+  <div class="container py-5">
+    <div class="row g-4">
+
+      <div class="col-lg-4 text-center text-lg-start">
+        <h5 class="fw-bold">Healthcare Connect</h5>
+        <p class="small text-secondary">
+          Connecting patients with trusted doctors and quality healthcare services.
+        </p>
+      </div>
+
+      <div class="col-lg-4 text-center">
+        <h5 class="fw-bold">Our Services</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-secondary text-decoration-none">Online Appointment</a></li>
+          <li><a href="#" class="text-secondary text-decoration-none">Find Doctors</a></li>
+          <li><a href="#" class="text-secondary text-decoration-none">Health Checkup</a></li>
+          <li><a href="#" class="text-secondary text-decoration-none">Emergency Support</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-4 text-center text-lg-end">
+        <h5 class="fw-bold">Contact Us</h5>
+        <p class="small text-secondary">
+          <i class="bi bi-geo-alt-fill me-2"></i>City Hospital Road
+        </p>
+        <p class="small text-secondary">
+          <i class="bi bi-telephone-fill me-2"></i>+91 98765 41230
+        </p>
+        <p class="small text-secondary">
+          <i class="bi bi-envelope-fill me-2"></i>support@healthcare.com
+        </p>
+      </div>
+
+    </div>
+
+    <hr class="border-secondary">
+
+    <div class="text-center small text-secondary">
+      © 2026 Healthcare Connect | All Rights Reserved
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
